@@ -1,0 +1,10 @@
+{
+  "name": "Abdul Rehman Portfolio",
+  "short_name": "Abdul Rehman",
+  "description": "Live project portfolio for Abdul Rehman.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#111111",
+  "theme_color": "#ffbc95",
+  "icons": []
+}
